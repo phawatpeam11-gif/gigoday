@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gigo the Krampus - ขโมยคริสต์มาส 128 บ้าน</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="hud">
+            <div class="hud-box">
+                <span class="label">บ้านที่ขโมยแล้ว</span>
+                <span id="score">0 / 128</span>
+            </div>
+            <div class="hud-box title-box">
+                <h1>GIGO: THE KRAMPUS</h1>
+            </div>
+            <div class="hud-box">
+                <span class="label">เวลาที่เหลือ</span>
+                <span id="timer">06:00</span>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="960" height="600"></canvas>
+
+        <!-- หน้าจอเริ่มเกม -->
+        <div id="start-screen" class="overlay">
+            <h2>👹 GIGO ผู้เกลียดคริสต์มาส</h2>
+            <p>
+                ณ ถ้ำบนภูเขาอันหนาวเหน็บ <strong>Gigo</strong> ปีศาจครัมปัสทนเสียงเพลงคริสต์มาสของพวกเอลฟ์ไม่ไหวอีกต่อไป!<br>
+                คืนนี้เขาจะลงไปขโมยคริสต์มาสจากหมู่บ้านเอลฟ์ทั้งหมด <strong>128 บ้าน</strong> ภายในเวลา <strong>6 นาที</strong>!
+            </p>
+            <div class="controls-info">
+                <p>🎮 <strong>W A S D / ลูกศร</strong> : เดิน</p>
+                <p>🎁 <strong>Spacebar</strong> : ขโมยคริสต์มาสเมื่ออยู่ใกล้บ้าน</p>
+                <p>⚠️ <strong>ระวังเอลฟ์ยาม</strong> : ชนแล้วจะเสียเวลาและติดมึน!</p>
+            </div>
+            <button id="start-btn">เริ่มปฏิบัติการ!</button>
+        </div>
+
+        <!-- หน้าจอจบเกม -->
+        <div id="end-screen" class="overlay hidden">
+            <h2 id="end-title">จบเกม</h2>
+            <p id="end-message"></p>
+            <button id="restart-btn">เล่นใหม่อีกครั้ง</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
